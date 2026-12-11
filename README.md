@@ -1,5 +1,20 @@
 # 💫 About Me:
-🌍 I'm based in VIETNAM<br>✉️ You can contact me at trantindang123@gmail.com<br>👥 I'm looking to collaborate on interesting project
+<table>
+  <tr>
+    <td width="60%">
+      <h3>Hello World! I'm Tinss 👋</h3>
+      <ul>
+        <li>🌍 I'm based in VIETNAM</b></li>
+        <li>👥 I'm looking to collaborate on interesting project</b></li>
+        <li>✉️ You can contact me at trantindang123@gmail.com</b></li>
+        <li>🔭 Web Developer</li>
+      </ul>
+    </td>
+    <td width="40%">
+      <img src="https://drive.google.com/file/d/1R5fWSogny1dBE7ZuW6zfPrOtAmA2ux8f/view?usp=sharing" />
+    </td>
+  </tr>
+</table>
 
 
 ## 🌐 Socials:
