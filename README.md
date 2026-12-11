@@ -11,7 +11,7 @@
       </ul>
     </td>
     <td width="40%">
-      <img src="https://drive.google.com/file/d/1R5fWSogny1dBE7ZuW6zfPrOtAmA2ux8f/view?usp=sharing" />
+      <img src="Coding Artificial Intelligence GIF by Pudgy Penguins.gif" />
     </td>
   </tr>
 </table>
