@@ -29,12 +29,13 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
+<img
+  alt="custom github contribution snake"
+  src="https://raw.githubusercontent.com/TinDT-b197/TinDT-b197/main/github-snake-custom.svg"
+/>
 ---
 [![](https://komarev.com/ghpvc/?username=TinDT-b197&icon=2&color=blueviolet)](https://visitcount.itsvg.in)
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<img
-  alt="custom github contribution snake"
-  src="https://raw.githubusercontent.com/TinDT-b197/TinDT-b197/main/github-snake-custom.svg"
-/>
+
